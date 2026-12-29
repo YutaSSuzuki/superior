@@ -8,9 +8,12 @@ Active
 
 `superior` 上に最初の検証VM `lab-01` を用意し、手元のPCから使える状態にする。作業の順序とKafka検証の完了条件は [ロードマップ](../roadmap/current-roadmap.md) を参照する。
 
+最初の構築は現在のUbuntu 24.04 LTS上で進める。ホストの26.04 LTSへのアップグレードは別途判断する。Kafka検証は `lab-01` へのSSH接続とVMの復元手順を確認した後に着手する。アプリとDBの常設環境は、作るシステムが決まった時点で設計する。
+
 ## Prerequisites
 
 - リポジトリ直下の [AGENTS.md](../../AGENTS.md) を読み、実機が `superior` であることを確認する。
+- Codexはcloneしたリポジトリのルートで起動する。Docs as Codeのスキルは [リポジトリに同梱](../../.agents/skills/docs-as-code-developer/SKILL.md) されている。
 - ホストのOS、仮想化フラグ、`/dev/kvm`、既存のサービスとネットワークを読み取りだけで確認する。結果を [現在の構成](../architecture/current-state.md) に反映する。
 - UEFIを確認する必要がある場合は、本体コンソールを操作できることを確認する。再起動やネットワーク変更の前には、対象・影響・復旧方法を説明し、利用者の「はい」を待つ。既存の設定ファイルを変更する前には、`AGENTS.md` に従ってバックアップを取る。
 

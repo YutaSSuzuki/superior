@@ -19,6 +19,8 @@ Accepted になった ADR は削除しない。変更時は Superseded として
 
 | ADR | Status | Decision |
 | --- | --- | --- |
+| [0001](0001-kvm-on-ubuntu.md) | Accepted | Ubuntu上にKVM/libvirtで検証環境を作る |
+| [0002](0002-repository-boundaries.md) | Accepted | ホストの運用と各アプリを別リポジトリで管理する |
 
 ## Reading Flow
 

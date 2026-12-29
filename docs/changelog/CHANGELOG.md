@@ -4,6 +4,8 @@
 
 ### Added
 
+- `superior` の仮想化方針、ホストとアプリのリポジトリの分け方、Kafka検証までのロードマップを記録。
+- ホストの確認結果と、最初の検証VMを構築するための手順を記録。
 - Documented Codex rules for approvals, read-only checks, configuration backups, credentials, and updating project docs.
 
 ### Fixed
